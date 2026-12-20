@@ -1,4 +1,4 @@
-/* Galeries du portfolio - pour ajouter une capture, ajoute une ligne [fichier, légende]. */
+/* Galeries du portfolio — pour ajouter une capture, ajoute une ligne [fichier, légende]. */
 const BASE_SIRH = "capture SIRH/";
 
 const GALLERIES = {
@@ -6,10 +6,11 @@ const GALLERIES = {
     "DG": {
       dir: BASE_SIRH + "Capture DG/",
       items: [
-        ["Tableau de bord 1.png", "Tableau de bord DG - indicateurs stratégiques"],
+        ["Tableau de bord 1.png", "Tableau de bord DG — indicateurs stratégiques"],
         ["Tableau de bord 2.png", "Turnover, ancienneté, absentéisme par service"],
         ["Tableau de bord 3.png", "Workflow de validation des demandes"],
         ["Liste Employés.png", "Gestion des employés : filtres, rôles, situations"],
+        ["Import Employe.png", "Import des employés depuis Excel"],
         ["Services.png", "Services et départements"],
         ["Postes.png", "Postes et fonctions par niveau"],
         ["affectations.png", "Affectations employés ↔ superviseurs"],
@@ -22,7 +23,7 @@ const GALLERIES = {
     "DAF": {
       dir: BASE_SIRH + "Capture DAF/",
       items: [
-        ["Tableau de bord Daf 1.png", "Tableau de bord DAF - masse salariale, congés, contrats"],
+        ["Tableau de bord Daf 1.png", "Tableau de bord DAF — masse salariale, congés, contrats"],
         ["Tableau de bord Daf 2.png", "Coût RH par service et évolution du coût moyen"],
         ["Tableau de bord Daf 3.png", "Effectifs par service et évolution des embauches"],
         ["Fiche de Paie.png", "Fiches de paie du mois, statut brouillon / validée"],
@@ -34,7 +35,7 @@ const GALLERIES = {
     "DT": {
       dir: BASE_SIRH + "Capture DT/",
       items: [
-        ["Tableau de bord DT 1.png", "Tableau de bord DT - présences du jour"],
+        ["Tableau de bord DT 1.png", "Tableau de bord DT — présences du jour"],
         ["Tableau de bord DT 2.png", "Alertes sous-effectif"],
         ["Tableau de bord DT 3.png", "Postes et compétences"],
         ["horaire des services.png", "Horaires de travail par service"],
@@ -46,22 +47,22 @@ const GALLERIES = {
     },
     /* À compléter avec la sortie de : ls '.\capture SIRH\Capture MANAGER\' et Capture EMPLOYEE */
     "Manager": { dir: BASE_SIRH + "Capture MANAGER/", items: [
-      ["Tableau_de_bord_MANAGER_1.png", "Tableau de bord Manager"],
+      ["Tableau de bord MANAGER 1.png", "Tableau de bord Manager"],
       ["Pointage.png", "Pointage de l'équipe"],
-      ["Traitement_demnde.png", "Traitement d'une demande d'absence"],
-      ["Proposition_de_prime.png", "Proposition de prime d'assiduité"],
-      ["Reglage_de_Pointage_pour_son_service.png", "Règles de pointage de son service"],
+      ["Traitement demnde.png", "Traitement d'une demande d'absence"],
+      ["Proposition de prime.png", "Proposition de prime d'assiduité"],
+      ["Reglage de Pointage pour son service.png", "Règles de pointage de son service"],
       ["notification.png", "Notifications"]
     ] },
     "Employé": { dir: BASE_SIRH + "Capture EMPLOYEE/", items: [
-      ["Tableau_de_bord_EMPLOYEE.png", "Tableau de bord Employé"],
-      ["mon_pointage.png", "Mon pointage"],
-      ["une_demande_dabscence.png", "Nouvelle demande d'absence"],
-      ["Etat_du_workflow_de_la_demande.png", "Suivi du workflow d'une demande"],
-      ["Mes_absences.png", "Mes absences"],
-      ["mes_fiche_de_paie.png", "Mes fiches de paie"],
-      ["Mon_horaire_de_travail.png", "Mon horaire de travail"],
-      ["messagerie_interne.png", "Messagerie interne"]
+      ["Tableau de bord EMPLOYEE.png", "Tableau de bord Employé"],
+      ["mon pointage.png", "Mon pointage"],
+      ["une demande d'abscence.png", "Nouvelle demande d'absence"],
+      ["Etat du workflow de la demande.png", "Suivi du workflow d'une demande"],
+      ["Mes absences.png", "Mes absences"],
+      ["mes fiche de paie.png", "Mes fiches de paie"],
+      ["Mon horaire de travail.png", "Mon horaire de travail"],
+      ["messagerie interne.png", "Messagerie interne"]
     ] }
   },
 
@@ -91,7 +92,6 @@ function figure(dir, [file, caption], group) {
   const img = document.createElement("img");
   img.src = src(dir, file);
   img.alt = caption;
-  img.loading = "lazy";
   a.appendChild(img);
   const c = document.createElement("figcaption");
   c.textContent = caption;

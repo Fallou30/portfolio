@@ -83,3 +83,9 @@ a{ color:var(--azure,#2c5f8a); }
 .x-timeline{ padding-left:20px; } .x-timeline span{ color:var(--x-muted); margin-left:8px; font-size:.9rem; }
 .x-footer{ padding-bottom:72px; }
 @media (max-width:720px){ .x-project{ padding:20px; } .x-nav{ padding:10px 16px; } .gallery.phone{ grid-template-columns:repeat(2,1fr); } }
+
+/* Sécurité : neutralise d'éventuelles règles de style.css qui masqueraient les galeries générées en JS */
+.gallery figure, .gallery a{ display:block !important; opacity:1 !important; visibility:visible !important; }
+.gallery img{ height:auto; opacity:1 !important; visibility:visible !important; min-height:60px; }
+.gallery.phone img{ height:auto; }
+.gallery[hidden]{ display:none; }
