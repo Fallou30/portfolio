@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fallou Tall : Ingénieur logiciel, Master II SIR</title>
+<title>Fallou Tall | Développeur fullstack, Master 2 SIR</title>
 <meta name="description" content="Portfolio de Fallou Tall : AgriBridge (plateforme microservices), SIRH (Django + Keycloak) et application mobile Flutter.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,10 +17,12 @@
 <header class="x-nav">
   <a class="x-brand" href="#top">Fallou Tall</a>
   <nav>
+    <a href="#apropos">À propos</a>
     <a href="#projets">Projets</a>
     <a href="#agribridge">AgriBridge</a>
     <a href="#sirh">SIRH</a>
     <a href="#film">Film App</a>
+    <a href="#autres">Autres projets</a>
     <a href="#competences">Compétences</a>
     <a href="#contact">Contact</a>
   </nav>
@@ -29,19 +31,39 @@
 <main id="top">
 
 <section class="x-hero x-wrap">
-  <p class="x-kicker">Master II SIR · UCAD, Dakar</p>
-  <h1>Je conçois et déploie des applications complètes, du back-end à l'application mobile.</h1>
-  <p class="x-lead">Étudiant en Master II Systèmes d'Information et Réseaux, je construis des plateformes web et mobiles : microservices, authentification centralisée, paie, pointage, applications Flutter. Trois projets ci-dessous, avec captures et stack.</p>
-  <p class="x-cta"><a class="x-btn" href="#projets">Voir mes projets</a> <a class="x-btn ghost" href="#contact">Me contacter</a></p>
+  <p class="x-kicker">Dakar, Sénégal</p>
+  <h1>Je construis des plateformes qui tiennent la route en production, pas seulement sur un tableau blanc.</h1>
+  <p class="x-lead">Développeur fullstack sorti du Master 2 Systèmes d'Information Répartis (UCAD). J'ai passé la dernière année à faire vivre AgriBridge, une plateforme microservices pour la chaîne de valeur agricole en Afrique de l'Ouest, du modèle de données jusqu'au cluster Kubernetes qui la fait tourner.</p>
+  <p class="x-cta"><a class="x-btn" href="#agribridge">Voir AgriBridge</a> <a class="x-btn ghost" href="#contact">Me contacter</a></p>
+  <figure class="x-herofig"><a href="dashboard.png" data-group="hero" data-caption="Tableau de bord producteur, AgriBridge"><img src="dashboard.png" alt="Tableau de bord AgriBridge affichant les offres, revenus et une alerte de pénurie régionale"></a><figcaption>Tableau de bord producteur, AgriBridge</figcaption></figure>
+</section>
+
+<section id="apropos" class="x-wrap">
+  <p class="x-kicker">À propos</p>
+  <h2>Du monolithe aux microservices, en passant par le terrain</h2>
+  <div class="x-two">
+    <div>
+      <p>Je viens du Sénégal et je conçois des systèmes pensés pour des contraintes réelles : connexions intermittentes, paiement mobile money, contenus multilingues. AgriBridge, le sujet de mon mémoire de Master 2, est né de cette approche : une marketplace agricole qui connecte producteurs, acheteurs, transporteurs et experts, avec diagnostic des maladies par IA et suivi logistique GPS.</p>
+      <p>À côté, j'ai construit et comparé plusieurs architectures (monolithique vs microservices), un SIRH complet pour la gestion RH, une application mobile de films, et plusieurs projets académiques en ML, big data et développement mobile.</p>
+    </div>
+    <dl class="x-facts">
+      <dt>Formation</dt><dd>Master 2 Systèmes d'Information Répartis, UCAD</dd>
+      <dt>Basé à</dt><dd>Dakar, Sénégal</dd>
+      <dt>Stack cœur</dt><dd>Django REST Framework, Angular, Flutter, Spring Boot</dd>
+      <dt>Terrain</dt><dd>Sénégal et Afrique de l'Ouest : agritech, mobile money, multilingue</dd>
+      <dt>GitHub</dt><dd><a href="https://github.com/Fallou30" target="_blank" rel="noopener">github.com/Fallou30</a></dd>
+    </dl>
+  </div>
 </section>
 
 <section id="projets" class="x-wrap">
   <h2>Projets phares</h2>
+  <p class="x-sub">3 projets détaillés</p>
 
   <!-- AgriBridge -->
   <article id="agribridge" class="x-project">
     <header>
-      <p class="x-kicker">Mémoire de Master II · 2025–2026 · encadré par Dr. Ndiouma Bame</p>
+      <p class="x-kicker">Mémoire de Master II · 2025 à 2026 · encadré par Dr. Ndiouma Bame</p>
       <h3>AgriBridge</h3>
       <p>Plateforme qui relie producteurs, acheteurs et transporteurs agricoles : mise en relation, suivi GPS des livraisons et diagnostic des cultures assisté par IA.</p>
     </header>
@@ -54,7 +76,7 @@
       <li><b>Déploiement</b> Docker + k3s sur OVH, CI GitHub Actions</li>
     </ul>
     <div class="stack"><span>Django REST</span><span>Kong</span><span>Kafka</span><span>PostgreSQL</span><span>MongoDB</span><span>Redis</span><span>Angular</span><span>Flutter</span><span>k3s</span></div>
-    <p class="x-links"><a class="x-btn" href="https://agribridge-web.pages.dev" target="_blank" rel="noopener">Voir la démo ↗</a></p>
+    <p class="x-links"><a class="x-btn" href="https://agribridge-web.pages.dev" target="_blank" rel="noopener">Démo en ligne ↗</a> <em class="x-priv">Code privé</em></p>
     <div class="gallery phone">
       <figure><a href="dashboard.png" data-group="agri" data-caption="Tableau de bord"><img src="dashboard.png" alt="AgriBridge : tableau de bord" loading="lazy"></a></figure>
       <figure><a href="diagnostic-ia.png" data-group="agri" data-caption="Diagnostic des cultures par IA"><img src="diagnostic-ia.png" alt="AgriBridge : diagnostic IA" loading="lazy"></a></figure>
@@ -66,9 +88,9 @@
   <!-- SIRH -->
   <article id="sirh" class="x-project">
     <header>
-      <p class="x-kicker">Stage au Centre de Suivi Écologique · mars – juillet 2026</p>
-      <h3>SIRH : gestion des ressources humaines</h3>
-      <p>Application de gestion RH complète : employés, paie, pointage, absences et primes, avec une interface adaptée à chaque rôle (DG, DAF, DT, Manager, Employé).</p>
+      <p class="x-kicker">Stage au Centre de Suivi Écologique · mars à juillet 2026</p>
+      <h3>SIRH , gestion des ressources humaines</h3>
+      <p>Une plateforme centralisée de gestion des ressources humaines : fiches employés, paie, pointage, workflow de validation des absences, primes et tableaux de bord, avec authentification centralisée et conformité RGPD. Chaque rôle (DG, DAF, DT, Manager, Employé) a son interface.</p>
     </header>
     <ul class="feature-points">
       <li><b>Paie</b> : IPRES, CSS, TRIMF, retenues sur absences, double validation DAF → DG, export Excel</li>
@@ -105,32 +127,68 @@
   </article>
 </section>
 
+<section id="autres" class="x-wrap">
+  <h2>Autres projets</h2>
+  <p class="x-sub">Académiques et personnels</p>
+  <h4 class="x-cat">Architecture et backend</h4>
+  <div class="x-cards">
+    <div><h5>Gestion de rendez-vous médicaux, microservices</h5><p>Patients, médecins, rendez-vous et authentification découplés, API Gateway, SSO Keycloak (JWT).</p><span>Spring Boot · Spring Cloud · Keycloak · Docker</span><a href="https://github.com/Fallou30" target="_blank" rel="noopener">GitHub</a></div>
+    <div><h5>Gestion de rendez-vous médicaux, monolithique</h5><p>La même application développée en architecture monolithique, pour comparaison directe des deux approches.</p><span>Spring Boot · Angular · Keycloak</span><a href="https://github.com/Fallou30" target="_blank" rel="noopener">GitHub</a></div>
+    <div><h5>Refactoring e-commerce vers microservices</h5><p>Migration d'un monolithe vers des services indépendants : produits, ventes, paiements, panier.</p><span>Java · Spring Boot · Docker</span><a href="https://github.com/Fallou30" target="_blank" rel="noopener">GitHub</a></div>
+  </div>
+  <h4 class="x-cat">IoT et données</h4>
+  <div class="x-cards">
+    <div><h5>SmartAgriSense, irrigation intelligente</h5><p>Projet de fin de licence : réseau de capteurs sol/eau, alertes automatiques, plateforme IoT distribuée.</p><span>Arduino/ESP8266 · ThingsBoard · SMTP</span><a href="https://github.com/Fallou30" target="_blank" rel="noopener">GitHub</a></div>
+    <div><h5>Analyse de données avec PySpark</h5><p>DataFrames et requêtes SQL complexes sur un cluster Docker pour de grands volumes de données.</p><span>PySpark · Spark SQL · MySQL</span><a href="https://github.com/Fallou30" target="_blank" rel="noopener">GitHub</a></div>
+    <div><h5>API de diagnostic médical</h5><p>Prédiction du risque de cancer du sein et de diabète via deux algorithmes de classification.</p><span>Python · Scikit-learn · Django</span><em>Code privé</em></div>
+  </div>
+  <h4 class="x-cat">Mobile et desktop</h4>
+  <div class="x-cards">
+    <div><h5>Gestion de commandes, desktop et web</h5><p>CRUD complet sur la base Northwind, client desktop et interface web côte à côte.</p><span>C# · .NET · WPF · ASP.NET Core MVC</span><a href="https://github.com/Fallou30" target="_blank" rel="noopener">GitHub</a></div>
+    <div><h5>School Manager, module de gestion scolaire</h5><p>Module Odoo personnalisé : enseignants, étudiants, classes, notes, import XML des données initiales.</p><span>Odoo · Python · XML</span><em>Code privé</em></div>
+  </div>
+</section>
+
 <section id="competences" class="x-wrap">
   <h2>Compétences</h2>
+  <p class="x-sub">Ce que j'utilise le plus souvent</p>
   <div class="x-skills">
-    <div><h4>Back-end</h4><p>Django, Django REST, Celery, Kafka, Kong</p></div>
-    <div><h4>Front &amp; mobile</h4><p>Angular, Flutter (BLoC, Provider), Bootstrap</p></div>
-    <div><h4>Données</h4><p>PostgreSQL, MongoDB, Redis, sqflite, Firestore</p></div>
-    <div><h4>Sécurité</h4><p>Keycloak (SSO, RBAC), chiffrement AES-256, RGPD</p></div>
-    <div><h4>DevOps</h4><p>Docker, Docker Compose, k3s, Nginx, GitHub Actions</p></div>
+    <div><h4>Backend</h4><p>Django / Django REST Framework<br>Spring Boot / Spring Cloud<br>PHP<br>APIs REST, architectures microservices</p></div>
+    <div><h4>Frontend et mobile</h4><p>Angular (signals)<br>Flutter / Dart (BLoC, Provider)</p></div>
+    <div><h4>Données</h4><p>PostgreSQL, MySQL, Oracle, SQL Server<br>MongoDB, Redis, MinIO<br>Spark / PySpark<br>Power BI, SSIS/SSRS</p></div>
+    <div><h4>Infra et outils</h4><p>Docker, Kubernetes (k3s)<br>Kong, Kafka<br>Keycloak (SSO, RBAC)<br>Git, GitHub Actions</p></div>
   </div>
 </section>
 
 <section id="formation" class="x-wrap">
   <h2>Parcours</h2>
-  <ol class="x-timeline">
-    <li><b>Master II SIR</b> : UCAD, Dakar <span>mémoire : AgriBridge</span></li>
-    <li><b>Stage au CSE</b>, Dakar <span>2 mars – 2 juillet 2026 · SIRH</span></li>
-  </ol>
-  <p class="note">Le parcours détaillé (licence, dates du Master) reste à compléter.</p>
+  <div class="x-two">
+    <div>
+      <h4>Formation</h4>
+      <ol class="x-timeline">
+        <li><b>2024 à 2025</b> Master 2, Systèmes d'Information Répartis, UCAD</li>
+        <li><b>2023 à 2024</b> Master 1 Informatique, UCAD</li>
+        <li><b>Mai 2024</b> Licence Informatique, UCAD</li>
+        <li><b>2019 à 2020</b> Baccalauréat série S2, Lycée Serigne Amadou Cissé de Pire</li>
+      </ol>
+    </div>
+    <div>
+      <h4>Langues</h4>
+      <ul class="x-langs"><li><b>Français</b> natif</li><li><b>Anglais</b> intermédiaire (B2)</li><li><b>Espagnol</b> notions</li></ul>
+    </div>
+  </div>
 </section>
 
 </main>
 
 <footer id="contact" class="x-wrap x-footer">
-  <h2>Contact</h2>
-  <p>Nord-Foire, Dakar, Sénégal</p>
-  <p><a href="mailto:tallfal2000@gmail.com">tallfal2000@gmail.com</a> · <a href="tel:+221785464650">+221 78 546 46 50</a> · <a href="https://github.com/Fallou30" target="_blank" rel="noopener">github.com/Fallou30</a></p>
+  <h2>Discutons de votre prochain projet.</h2>
+  <dl class="x-facts">
+    <dt>Email</dt><dd><a href="mailto:tallfal2000@gmail.com">tallfal2000@gmail.com</a></dd>
+    <dt>Téléphone</dt><dd><a href="tel:+221785464650">+221 78 546 46 50</a></dd>
+    <dt>GitHub</dt><dd><a href="https://github.com/Fallou30" target="_blank" rel="noopener">github.com/Fallou30</a></dd>
+    <dt>Localisation</dt><dd>Nord-Foire, Dakar, Sénégal</dd>
+  </dl>
 </footer>
 
 <dialog id="lightbox" aria-label="Aperçu de la capture">
