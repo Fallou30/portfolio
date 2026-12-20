@@ -1,4 +1,4 @@
-/* Galeries du portfolio — pour ajouter une capture, ajoute une ligne [fichier, légende]. */
+/* Galeries du portfolio : pour ajouter une capture, ajoute une ligne [fichier, légende]. */
 const BASE_SIRH = "capture SIRH/";
 
 const GALLERIES = {
@@ -6,7 +6,7 @@ const GALLERIES = {
     "DG": {
       dir: BASE_SIRH + "Capture DG/",
       items: [
-        ["Tableau de bord 1.png", "Tableau de bord DG — indicateurs stratégiques"],
+        ["Tableau de bord 1.png", "Tableau de bord DG : indicateurs stratégiques"],
         ["Tableau de bord 2.png", "Turnover, ancienneté, absentéisme par service"],
         ["Tableau de bord 3.png", "Workflow de validation des demandes"],
         ["Liste Employés.png", "Gestion des employés : filtres, rôles, situations"],
@@ -23,7 +23,7 @@ const GALLERIES = {
     "DAF": {
       dir: BASE_SIRH + "Capture DAF/",
       items: [
-        ["Tableau de bord Daf 1.png", "Tableau de bord DAF — masse salariale, congés, contrats"],
+        ["Tableau de bord Daf 1.png", "Tableau de bord DAF : masse salariale, congés, contrats"],
         ["Tableau de bord Daf 2.png", "Coût RH par service et évolution du coût moyen"],
         ["Tableau de bord Daf 3.png", "Effectifs par service et évolution des embauches"],
         ["Fiche de Paie.png", "Fiches de paie du mois, statut brouillon / validée"],
@@ -35,7 +35,7 @@ const GALLERIES = {
     "DT": {
       dir: BASE_SIRH + "Capture DT/",
       items: [
-        ["Tableau de bord DT 1.png", "Tableau de bord DT — présences du jour"],
+        ["Tableau de bord DT 1.png", "Tableau de bord DT : présences du jour"],
         ["Tableau de bord DT 2.png", "Alertes sous-effectif"],
         ["Tableau de bord DT 3.png", "Postes et compétences"],
         ["horaire des services.png", "Horaires de travail par service"],

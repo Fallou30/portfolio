@@ -1,4 +1,4 @@
-/* Ajouts au design existant — à lier APRÈS style.css */
+/* Ajouts au design existant : à lier APRÈS style.css */
 
 /* Onglets SIRH */
 .tabs{ display:flex; gap:8px; flex-wrap:wrap; margin-top:32px; }
@@ -89,3 +89,23 @@ a{ color:var(--azure,#2c5f8a); }
 .gallery img{ height:auto; opacity:1 !important; visibility:visible !important; min-height:60px; }
 .gallery.phone img{ height:auto; }
 .gallery[hidden]{ display:none; }
+
+/* Sections ajoutées : à propos, autres projets, compétences, contact */
+.x-sub{ margin:-4px 0 0; color:var(--x-muted); }
+.x-two{ display:grid; grid-template-columns:1.4fr 1fr; gap:40px; margin-top:20px; }
+.x-facts{ margin:0; display:grid; grid-template-columns:auto 1fr; gap:10px 20px; font-size:.95rem; }
+.x-facts dt{ color:var(--x-muted); } .x-facts dd{ margin:0; }
+.x-herofig{ margin:36px 0 0; } .x-herofig img{ width:100%; border:1px solid var(--x-line); border-radius:12px; display:block; }
+.x-herofig figcaption{ margin-top:6px; font-size:.8rem; color:var(--x-muted); }
+.x-cat{ margin:32px 0 12px; font-size:.82rem; letter-spacing:.06em; text-transform:uppercase; color:var(--ochre,#b7791f); }
+.x-cards{ display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; }
+.x-cards>div{ background:#fff; border:1px solid var(--x-line); border-radius:12px; padding:18px; display:flex; flex-direction:column; gap:8px; }
+.x-cards h5{ margin:0; font-size:1rem; font-family:Fraunces,serif; color:var(--forest,#1b4332); }
+.x-cards p{ margin:0; font-size:.9rem; color:var(--x-muted); flex:1; }
+.x-cards span{ font-size:.78rem; color:var(--forest,#1b4332); }
+.x-cards a,.x-cards em,.x-priv{ font-size:.82rem; font-style:normal; }
+.x-priv{ color:var(--x-muted); }
+.x-langs{ list-style:none; padding:0; margin:0; } .x-langs li{ padding:4px 0; }
+.x-timeline{ list-style:none; padding:0; } .x-timeline li{ padding:6px 0; border-bottom:1px solid var(--x-line); } .x-timeline b{ display:inline-block; min-width:110px; }
+.x-skills p{ line-height:1.8; }
+@media (max-width:860px){ .x-two{ grid-template-columns:1fr; gap:24px; } }
