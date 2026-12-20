@@ -1,336 +1,147 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Fallou Tall — Développeur Fullstack</title>
-<meta name="description" content="Portfolio de Fallou Tall, développeur fullstack à Dakar — AgriBridge, SIRH, architectures microservices et projets académiques.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fallou Tall — Ingénieur logiciel, Master II SIR</title>
+<meta name="description" content="Portfolio de Fallou Tall : AgriBridge (plateforme microservices), SIRH (Django + Keycloak) et application mobile Flutter.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="extra.css">
+<script src="main.js" defer></script>
 </head>
 <body>
 
-<nav class="nav">
-  <div class="nav-inner">
-    <a class="nav-mark" href="#top">Fallou Tall</a>
-    <ul class="nav-links">
-      <li><a href="#agribridge">AgriBridge</a></li>
-      <li><a href="#projets">Projets</a></li>
-      <li><a href="#competences">Compétences</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </div>
-</nav>
-
-<header class="hero wrap" id="top">
-  <div class="hero-grid">
-    <div class="hero-text">
-      <p class="hero-eyebrow">Dakar, Sénégal</p>
-      <h1>Je construis des plateformes qui tiennent la route en production, pas seulement sur un tableau blanc.</h1>
-      <p class="hero-lede">Développeur fullstack sorti du Master 2 Systèmes d'Information Répartis (UCAD). J'ai passé la dernière année à faire vivre AgriBridge — une plateforme microservices pour la chaîne de valeur agricole en Afrique de l'Ouest — du modèle de données jusqu'au cluster Kubernetes qui la fait tourner.</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="#agribridge">Voir AgriBridge</a>
-        <a class="btn btn-ghost" href="mailto:tallfal2000@gmail.com">Me contacter</a>
-      </div>
-    </div>
-    <div class="hero-frame">
-      <img src="dashboard.png" alt="Tableau de bord AgriBridge affichant les offres, revenus et une alerte de pénurie régionale" loading="eager">
-      <div class="tag">Tableau de bord producteur — AgriBridge</div>
-    </div>
-  </div>
+<header class="x-nav">
+  <a class="x-brand" href="#top">Fallou Tall</a>
+  <nav>
+    <a href="#projets">Projets</a>
+    <a href="#agribridge">AgriBridge</a>
+    <a href="#sirh">SIRH</a>
+    <a href="#film">Film App</a>
+    <a href="#competences">Compétences</a>
+    <a href="#contact">Contact</a>
+  </nav>
 </header>
 
-<section id="about">
-  <div class="wrap about-grid">
-    <div>
-      <p class="hero-eyebrow">À propos</p>
-      <h2 style="font-size:1.9rem; margin-bottom:18px;">Du monolithe aux microservices, en passant par le terrain</h2>
-      <p>Je viens du Sénégal et je conçois des systèmes pensés pour des contraintes réelles : connexions intermittentes, paiement mobile money, contenus multilingues. AgriBridge, le sujet de mon mémoire de Master 2, est né de cette approche — une marketplace agricole qui connecte producteurs, acheteurs, transporteurs et experts, avec diagnostic des maladies par IA et suivi logistique GPS.</p>
-      <p>À côté, j'ai construit et comparé plusieurs architectures (monolithique vs microservices), un SIRH complet pour la gestion RH, et plusieurs projets académiques en ML, big data et développement mobile.</p>
-    </div>
-    <ul class="about-facts">
-      <li><span class="k">Formation</span><span>Master 2 Systèmes d'Information Répartis — UCAD</span></li>
-      <li><span class="k">Basé à</span><span>Dakar, Sénégal</span></li>
-      <li><span class="k">Stack cœur</span><span>Django REST Framework, Angular, Flutter, Spring Boot</span></li>
-      <li><span class="k">Terrain</span><span>Sénégal &amp; Afrique de l'Ouest — agritech, mobile money, multilingue</span></li>
-      <li><span class="k">GitHub</span><span><a href="https://github.com/Fallou30" target="_blank" rel="noopener">github.com/Fallou30</a></span></li>
+<main id="top">
+
+<section class="x-hero x-wrap">
+  <p class="x-kicker">Master II SIR · UCAD, Dakar</p>
+  <h1>Je conçois et déploie des applications complètes, du back-end à l'application mobile.</h1>
+  <p class="x-lead">Étudiant en Master II Systèmes d'Information et Réseaux, je construis des plateformes web et mobiles : microservices, authentification centralisée, paie, pointage, applications Flutter. Trois projets ci-dessous, avec captures et stack.</p>
+  <p class="x-cta"><a class="x-btn" href="#projets">Voir mes projets</a> <a class="x-btn ghost" href="#contact">Me contacter</a></p>
+</section>
+
+<section id="projets" class="x-wrap">
+  <h2>Projets phares</h2>
+
+  <!-- AgriBridge -->
+  <article id="agribridge" class="x-project">
+    <header>
+      <p class="x-kicker">Mémoire de Master II · 2025–2026 · encadré par Dr. Ndiouma Bame</p>
+      <h3>AgriBridge</h3>
+      <p>Plateforme qui relie producteurs, acheteurs et transporteurs agricoles : mise en relation, suivi GPS des livraisons et diagnostic des cultures assisté par IA.</p>
+    </header>
+    <ul class="feature-points">
+      <li><b>14 microservices</b> Django REST derrière une passerelle Kong</li>
+      <li><b>Événements</b> asynchrones via Kafka entre les services</li>
+      <li><b>Données</b> PostgreSQL, MongoDB, Redis, stockage MinIO</li>
+      <li><b>Web</b> Angular (signals) et <b>mobile</b> Flutter (BLoC)</li>
+      <li><b>4 langues</b> : français, anglais, portugais, arabe</li>
+      <li><b>Déploiement</b> Docker + k3s sur OVH, CI GitHub Actions</li>
     </ul>
+    <div class="stack"><span>Django REST</span><span>Kong</span><span>Kafka</span><span>PostgreSQL</span><span>MongoDB</span><span>Redis</span><span>Angular</span><span>Flutter</span><span>k3s</span></div>
+    <p class="x-links"><a class="x-btn" href="https://agribridge-web.pages.dev" target="_blank" rel="noopener">Voir la démo ↗</a></p>
+    <div class="gallery phone">
+      <figure><a href="dashboard.png" data-group="agri" data-caption="Tableau de bord"><img src="dashboard.png" alt="AgriBridge : tableau de bord" loading="lazy"></a></figure>
+      <figure><a href="diagnostic-ia.png" data-group="agri" data-caption="Diagnostic des cultures par IA"><img src="diagnostic-ia.png" alt="AgriBridge : diagnostic IA" loading="lazy"></a></figure>
+      <figure><a href="gps-tracking.png" data-group="agri" data-caption="Suivi GPS des livraisons"><img src="gps-tracking.png" alt="AgriBridge : suivi GPS" loading="lazy"></a></figure>
+      <figure><a href="transporteurs.png" data-group="agri" data-caption="Transporteurs"><img src="transporteurs.png" alt="AgriBridge : transporteurs" loading="lazy"></a></figure>
+    </div>
+  </article>
+
+  <!-- SIRH -->
+  <article id="sirh" class="x-project">
+    <header>
+      <p class="x-kicker">Stage au Centre de Suivi Écologique · mars – juillet 2026</p>
+      <h3>SIRH — gestion des ressources humaines</h3>
+      <p>Application de gestion RH complète : employés, paie, pointage, absences et primes, avec une interface adaptée à chaque rôle (DG, DAF, DT, Manager, Employé).</p>
+    </header>
+    <ul class="feature-points">
+      <li><b>Paie</b> : IPRES, CSS, TRIMF, retenues sur absences, double validation DAF → DG, export Excel</li>
+      <li><b>Pointage</b> : règles de retard, absence automatique, horaires par service</li>
+      <li><b>Absences</b> : workflow Manager → DT → DG avec relance et escalade automatiques</li>
+      <li><b>Primes d'assiduité</b> proposées puis validées DAF → DG</li>
+      <li><b>Sécurité</b> : SSO Keycloak, 7 rôles, plus de 35 permissions, champs chiffrés AES-256, RGPD</li>
+      <li><b>Exploitation</b> : tâches Celery, sauvegardes quotidiennes, Docker Compose, Nginx</li>
+    </ul>
+    <div class="stack"><span>Django 5.1</span><span>DRF</span><span>PostgreSQL 16</span><span>Keycloak 26</span><span>Celery</span><span>Redis</span><span>Bootstrap 5</span><span>Docker</span><span>Nginx</span></div>
+    <p class="gallery-label">Captures par rôle · cliquer pour agrandir</p>
+    <div class="tabs" id="sirh-tabs" role="tablist" aria-label="Captures par rôle"></div>
+    <div class="gallery wide" id="sirh-grid"></div>
+  </article>
+
+  <!-- Film App -->
+  <article id="film" class="x-project">
+    <header>
+      <p class="x-kicker">Projet d'examen · application Android</p>
+      <h3>Film App</h3>
+      <p>Application mobile de découverte de films : recherche, fiches détaillées, bandes-annonces, favoris et commentaires notés, avec thème clair / sombre et mode hors ligne.</p>
+    </header>
+    <ul class="feature-points">
+      <li><b>API TMDB</b> : à l'affiche, populaires, recherche, distribution, films similaires</li>
+      <li><b>Firebase Auth</b> et <b>Cloud Firestore</b> : favoris et « à regarder plus tard » synchronisés</li>
+      <li><b>Commentaires notés</b> protégés par des règles de sécurité Firestore</li>
+      <li><b>Hors ligne</b> : cache sqflite, détection de connexion</li>
+      <li><b>Bande-annonce</b> YouTube intégrée à l'écran de détail</li>
+      <li><b>Material 3</b>, état géré avec Provider, thème mémorisé</li>
+    </ul>
+    <div class="stack"><span>Flutter</span><span>Provider</span><span>TMDB</span><span>Firebase Auth</span><span>Firestore</span><span>sqflite</span></div>
+    <p class="x-links"><a class="x-btn" href="https://github.com/Fallou30/movie-app-flutter" target="_blank" rel="noopener">Code sur GitHub ↗</a></p>
+    <div class="gallery phone" id="film-grid"></div>
+  </article>
+</section>
+
+<section id="competences" class="x-wrap">
+  <h2>Compétences</h2>
+  <div class="x-skills">
+    <div><h4>Back-end</h4><p>Django, Django REST, Celery, Kafka, Kong</p></div>
+    <div><h4>Front &amp; mobile</h4><p>Angular, Flutter (BLoC, Provider), Bootstrap</p></div>
+    <div><h4>Données</h4><p>PostgreSQL, MongoDB, Redis, sqflite, Firestore</p></div>
+    <div><h4>Sécurité</h4><p>Keycloak (SSO, RBAC), chiffrement AES-256, RGPD</p></div>
+    <div><h4>DevOps</h4><p>Docker, Docker Compose, k3s, Nginx, GitHub Actions</p></div>
   </div>
 </section>
 
-<section id="agribridge">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>Projets phares</h2>
-      <span class="count">2 projets détaillés</span>
-    </div>
-
-    <article class="feature">
-      <div class="feature-top">
-        <div>
-          <p class="feature-kicker">Mémoire de Master 2 — 2025–2026</p>
-          <h3>AgriBridge</h3>
-        </div>
-        <div class="feature-links">
-          <a class="pill live" href="https://agribridge-web.pages.dev/login?returnUrl=%2Fdashboard" target="_blank" rel="noopener">Démo en ligne</a>
-          <span class="pill private">Code privé</span>
-        </div>
-      </div>
-      <p class="feature-desc">Une plateforme digitale intégrée pour la chaîne de valeur agricole : marketplace, conseils agricoles, diagnostic des maladies par machine learning, logistique et paiement mobile money. Elle connecte producteurs, acheteurs, transporteurs et coopératives au Sénégal et dans la région ECOWAS, en quatre langues.</p>
-
-      <div class="feature-meta">
-        <div><div class="k">Architecture</div><div class="v">14 microservices Django REST, API Gateway Kong, événements Kafka</div></div>
-        <div><div class="k">Données</div><div class="v">PostgreSQL, MongoDB, Redis, MinIO — bases polyglottes</div></div>
-        <div><div class="k">Clients</div><div class="v">Web Angular (signals) + mobile Flutter/BLoC, FR/EN/PT/AR</div></div>
-        <div><div class="k">Déploiement</div><div class="v">Docker, Kubernetes (k3s) sur OVH, CI/CD GitHub Actions</div></div>
-        <div><div class="k">Encadrement</div><div class="v">Dr. Ndiouma Bame — UCAD</div></div>
-        <div><div class="k">Durée</div><div class="v">Effort continu sur plus d'un an</div></div>
-      </div>
-
-      <div class="gallery">
-        <figure>
-          <a href="dashboard.png" target="_blank" rel="noopener">
-            <img src="dashboard.png" alt="Tableau de bord producteur avec alerte de pénurie" loading="lazy">
-          </a>
-          <figcaption>Tableau de bord producteur</figcaption>
-        </figure>
-        <figure>
-          <a href="gps-tracking.png" target="_blank" rel="noopener">
-            <img src="gps-tracking.png" alt="Suivi GPS temps réel d'une livraison" loading="lazy">
-          </a>
-          <figcaption>Suivi GPS en temps réel</figcaption>
-        </figure>
-        <figure>
-          <a href="transporteurs.png" target="_blank" rel="noopener">
-            <img src="transporteurs.png" alt="Liste des transporteurs disponibles avec filtres" loading="lazy">
-          </a>
-          <figcaption>Marketplace transporteurs</figcaption>
-        </figure>
-        <figure>
-          <a href="diagnostic-ia.png" target="_blank" rel="noopener">
-            <img src="diagnostic-ia.png" alt="Formulaire de soumission d'une photo pour diagnostic IA" loading="lazy">
-          </a>
-          <figcaption>Diagnostic des cultures par IA</figcaption>
-        </figure>
-      </div>
-    </article>
-
-    <article class="feature">
-      <div class="feature-top">
-        <div>
-          <p class="feature-kicker">Projet d'entreprise</p>
-          <h3>SIRH — Ressources Humaines</h3>
-        </div>
-        <div class="feature-links">
-          <span class="pill private">Code privé</span>
-        </div>
-      </div>
-      <p class="feature-desc">Une plateforme centralisée de gestion des ressources humaines construite à partir d'un cahier des charges complet : utilisateurs et rôles, fiches employés, workflow de validation des absences, tableau de bord KPI et audit de traçabilité — avec authentification centralisée et conformité RGPD en tête.</p>
-
-      <div class="feature-meta">
-        <div><div class="k">Backend</div><div class="v">Django + Django REST Framework, PostgreSQL</div></div>
-        <div><div class="k">Auth</div><div class="v">Keycloak — SSO, RBAC fin par rôle (DG, DAF, Manager, Employé…)</div></div>
-        <div><div class="k">Workflow</div><div class="v">Demandes d'absence avec validation, notifications, escalade automatique</div></div>
-        <div><div class="k">Pilotage</div><div class="v">KPI RH : absentéisme, effectifs, taux de validation, export PDF/Excel</div></div>
-        <div><div class="k">Déploiement</div><div class="v">Docker, interface responsive, FR/EN</div></div>
-        <div><div class="k">Conformité</div><div class="v">Journal d'audit, chiffrement des données sensibles, RGPD</div></div>
-      </div>
-    </article>
-  </div>
+<section id="formation" class="x-wrap">
+  <h2>Parcours</h2>
+  <ol class="x-timeline">
+    <li><b>Master II SIR</b> : UCAD, Dakar <span>mémoire : AgriBridge</span></li>
+    <li><b>Stage au CSE</b>, Dakar <span>2 mars – 2 juillet 2026 · SIRH</span></li>
+  </ol>
+  <p class="note">Le parcours détaillé (licence, dates du Master) reste à compléter.</p>
 </section>
 
-<section id="projets">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>Autres projets</h2>
-      <span class="count">Académiques &amp; personnels</span>
-    </div>
+</main>
 
-    <div class="plist">
-      <div class="plist-group">
-        <h3>Architecture &amp; backend</h3>
-        <div class="prow">
-          <div>
-            <span class="prow-name">Gestion de rendez-vous médicaux — microservices</span>
-            <span class="prow-desc">Patients, médecins, rendez-vous et authentification découplés, API Gateway, SSO Keycloak (JWT).</span>
-          </div>
-          <span class="prow-stack">Spring Boot · Spring Cloud · Keycloak · Docker</span>
-          <a class="prow-link active" href="https://github.com/Fallou30/gestion-rendez-vous-medical" target="_blank" rel="noopener">GitHub</a>
-        </div>
-        <div class="prow">
-          <div>
-            <span class="prow-name">Gestion de rendez-vous médicaux — monolithique</span>
-            <span class="prow-desc">La même application développée en architecture monolithique, pour comparaison directe des deux approches.</span>
-          </div>
-          <span class="prow-stack">Spring Boot · Angular · Keycloak</span>
-          <a class="prow-link active" href="https://github.com/Fallou30/gestion-rendez-vous-monilitique" target="_blank" rel="noopener">GitHub</a>
-        </div>
-        <div class="prow">
-          <div>
-            <span class="prow-name">Refactoring e-commerce vers microservices</span>
-            <span class="prow-desc">Migration d'un monolithe vers des services indépendants : produits, ventes, paiements, panier.</span>
-          </div>
-          <span class="prow-stack">Java · Spring Boot · Docker</span>
-          <a class="prow-link active" href="https://github.com/Fallou30/Micro-E-Commerce" target="_blank" rel="noopener">GitHub</a>
-        </div>
-      </div>
-
-      <div class="plist-group">
-        <h3>IoT &amp; données</h3>
-        <div class="prow">
-          <div>
-            <span class="prow-name">SmartAgriSense — irrigation intelligente</span>
-            <span class="prow-desc">Projet de fin de licence : réseau de capteurs sol/eau, alertes automatiques, plateforme IoT distribuée.</span>
-          </div>
-          <span class="prow-stack">Arduino/ESP8266 · ThingsBoard · SMTP</span>
-          <a class="prow-link active" href="https://github.com/Fallou30/SmartAgriSense" target="_blank" rel="noopener">GitHub</a>
-        </div>
-        <div class="prow">
-          <div>
-            <span class="prow-name">Analyse de données avec PySpark</span>
-            <span class="prow-desc">DataFrames et requêtes SQL complexes sur un cluster Docker pour de grands volumes de données.</span>
-          </div>
-          <span class="prow-stack">PySpark · Spark SQL · MySQL</span>
-          <a class="prow-link active" href="https://github.com/Fallou30/BigdataSpark" target="_blank" rel="noopener">GitHub</a>
-        </div>
-        <div class="prow">
-          <div>
-            <span class="prow-name">API de diagnostic médical</span>
-            <span class="prow-desc">Prédiction du risque de cancer du sein et de diabète via deux algorithmes de classification.</span>
-          </div>
-          <span class="prow-stack">Python · Scikit-learn · Django</span>
-          <span class="prow-link inactive">Code privé</span>
-        </div>
-      </div>
-
-      <div class="plist-group">
-        <h3>Mobile &amp; desktop</h3>
-        <div class="prow">
-          <div>
-            <span class="prow-name">Application mobile de gestion de films</span>
-            <span class="prow-desc">Discovery et listes de films avec mode hors ligne, recherche avancée, bandes-annonces.</span>
-          </div>
-          <span class="prow-stack">Flutter · Provider · API TMDb</span>
-          <a class="prow-link active" href="https://github.com/Fallou30/movie-app-flutter" target="_blank" rel="noopener">GitHub</a>
-        </div>
-        <div class="prow">
-          <div>
-            <span class="prow-name">Gestion de commandes — desktop &amp; web</span>
-            <span class="prow-desc">CRUD complet sur la base Northwind, client desktop et interface web côte à côte.</span>
-          </div>
-          <span class="prow-stack">C# · .NET · WPF · ASP.NET Core MVC</span>
-          <a class="prow-link active" href="https://github.com/Fallou30/gestion-commande-wfp" target="_blank" rel="noopener">GitHub</a>
-        </div>
-        <div class="prow">
-          <div>
-            <span class="prow-name">School Manager — module de gestion scolaire</span>
-            <span class="prow-desc">Module Odoo personnalisé : enseignants, étudiants, classes, notes, import XML des données initiales.</span>
-          </div>
-          <span class="prow-stack">Odoo · Python · XML</span>
-          <span class="prow-link inactive">Code privé</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="competences">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>Compétences</h2>
-      <span class="count">Ce que j'utilise le plus souvent</span>
-    </div>
-    <div class="skills-grid">
-      <div class="skill-col">
-        <h3>Backend</h3>
-        <ul>
-          <li><b>Django</b> / Django REST Framework</li>
-          <li><b>Spring Boot</b> / Spring Cloud</li>
-          <li>PHP</li>
-          <li>APIs REST, architectures microservices</li>
-        </ul>
-      </div>
-      <div class="skill-col">
-        <h3>Frontend &amp; mobile</h3>
-        <ul>
-          <li><b>Angular</b> (signals)</li>
-          <li><b>Flutter</b> / Dart (BLoC, Provider)</li>
-        </ul>
-      </div>
-      <div class="skill-col">
-        <h3>Données</h3>
-        <ul>
-          <li>PostgreSQL, MySQL, Oracle, SQL Server</li>
-          <li>MongoDB, Redis, MinIO</li>
-          <li>Spark / PySpark</li>
-          <li>Power BI, SSIS/SSRS</li>
-        </ul>
-      </div>
-      <div class="skill-col">
-        <h3>Infra &amp; outils</h3>
-        <ul>
-          <li>Docker, Kubernetes (k3s)</li>
-          <li>Kong, Kafka</li>
-          <li>Keycloak (SSO, RBAC)</li>
-          <li>Git, GitHub Actions</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="formation">
-  <div class="wrap formation">
-    <div>
-      <p class="hero-eyebrow">Parcours</p>
-      <h2 style="font-size:1.9rem; margin-bottom:18px;">Formation</h2>
-      <ul class="timeline">
-        <li><span class="y">2024 – 2025</span><div class="t">Master 2, Systèmes d'Information Répartis — UCAD</div></li>
-        <li><span class="y">2023 – 2024</span><div class="t">Master 1 Informatique — UCAD</div></li>
-        <li><span class="y">Mai 2024</span><div class="t">Licence Informatique — UCAD</div></li>
-        <li><span class="y">2019 – 2020</span><div class="t">Baccalauréat série S2 — Lycée Serigne Amadou Cissé de Pire</div></li>
-      </ul>
-    </div>
-    <div>
-      <p class="hero-eyebrow">Langues</p>
-      <h2 style="font-size:1.9rem; margin-bottom:18px;">Langues</h2>
-      <ul class="timeline">
-        <li><span class="y">Natif</span><div class="t">Français</div></li>
-        <li><span class="y">Intermédiaire (B2)</span><div class="t">Anglais</div></li>
-        <li><span class="y">Notions</span><div class="t">Espagnol</div></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section id="contact" class="contact">
-  <div class="wrap">
-    <p class="hero-eyebrow">Contact</p>
-    <h2>Discutons de votre prochain projet.</h2>
-    <div class="contact-row">
-      <div class="contact-item">
-        <div class="k">Email</div>
-        <a href="mailto:tallfal2000@gmail.com">tallfal2000@gmail.com</a>
-      </div>
-      <div class="contact-item">
-        <div class="k">Téléphone</div>
-        <a href="tel:+221785464650">+221 78 546 46 50</a>
-      </div>
-      <div class="contact-item">
-        <div class="k">GitHub</div>
-        <a href="https://github.com/Fallou30" target="_blank" rel="noopener">github.com/Fallou30</a>
-      </div>
-      <div class="contact-item">
-        <div class="k">Localisation</div>
-        <span>Nord-Foire, Dakar, Sénégal</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<footer class="wrap">
-  <span>Fallou Tall — Dakar, Sénégal</span>
-  <span>Construit à la main, sans framework.</span>
+<footer id="contact" class="x-wrap x-footer">
+  <h2>Contact</h2>
+  <p>Nord-Foire, Dakar, Sénégal</p>
+  <p><a href="mailto:tallfal2000@gmail.com">tallfal2000@gmail.com</a> · <a href="tel:+221785464650">+221 78 546 46 50</a> · <a href="https://github.com/Fallou30" target="_blank" rel="noopener">github.com/Fallou30</a></p>
 </footer>
+
+<dialog id="lightbox" aria-label="Aperçu de la capture">
+  <figure>
+    <img alt="">
+    <figcaption></figcaption>
+  </figure>
+  <button class="lb-prev" type="button" aria-label="Précédente">‹</button>
+  <button class="lb-next" type="button" aria-label="Suivante">›</button>
+  <button class="lb-close" type="button" aria-label="Fermer">×</button>
+</dialog>
 
 </body>
 </html>
